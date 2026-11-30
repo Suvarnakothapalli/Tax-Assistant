@@ -1,0 +1,99 @@
+{
+  "financial_year": "FY 2025-26",
+  "assessment_year": "AY 2026-27",
+  "configured": true,
+  "verified": true,
+  "notes": "Rules per Finance Act 2025 applicable to FY 2025-26 (AY 2026-27), including revised New Regime slabs (0-4L nil, 4L-8L 5%, ..., >24L 30%) and Section 87A rebate up to ₹12,00,000 normal income.",
+  "capital_gains": {
+    "stcg_111a_rate": 0.20,
+    "ltcg_112a_exemption": 125000,
+    "ltcg_112a_rate": 0.125,
+    "ltcg_other_112_rate": 0.125,
+    "cg_surcharge_cap_rate": 0.15
+  },
+  "regimes": {
+    "new": {
+      "label": "New Tax Regime (u/s 115BAC)",
+      "standard_deduction_salary": 75000,
+      "employer_nps_80ccd2_pct": 0.14,
+      "employer_nps_80ccd2_govt_pct": 0.14,
+      "slabs": [
+        { "min": 0, "max": 400000, "rate": 0.0 },
+        { "min": 400000, "max": 800000, "rate": 0.05 },
+        { "min": 800000, "max": 1200000, "rate": 0.10 },
+        { "min": 1200000, "max": 1600000, "rate": 0.15 },
+        { "min": 1600000, "max": 2000000, "rate": 0.20 },
+        { "min": 2000000, "max": 2400000, "rate": 0.25 },
+        { "min": 2400000, "max": null, "rate": 0.30 }
+      ],
+      "rebate_87a": {
+        "resident_only": true,
+        "income_limit": 1200000,
+        "max_rebate": 60000,
+        "marginal_relief": true,
+        "excludes_special_rate_cg": true
+      },
+      "surcharge_slabs": [
+        { "min": 5000000, "max": 10000000, "rate": 0.10 },
+        { "min": 10000000, "max": 20000000, "rate": 0.15 },
+        { "min": 20000000, "max": null, "rate": 0.25 }
+      ],
+      "cess_rate": 0.04,
+      "allowed_deductions": [
+        "standard_deduction",
+        "employer_nps_80ccd2"
+      ]
+    },
+    "old": {
+      "label": "Old Tax Regime",
+      "standard_deduction_salary": 50000,
+      "professional_tax_max": 2500,
+      "employer_nps_80ccd2_pct": 0.10,
+      "employer_nps_80ccd2_govt_pct": 0.14,
+      "slabs_by_age_group": {
+        "below_60": [
+          { "min": 0, "max": 250000, "rate": 0.0 },
+          { "min": 250000, "max": 500000, "rate": 0.05 },
+          { "min": 500000, "max": 1000000, "rate": 0.20 },
+          { "min": 1000000, "max": null, "rate": 0.30 }
+        ],
+        "senior_60_to_80": [
+          { "min": 0, "max": 300000, "rate": 0.0 },
+          { "min": 300000, "max": 500000, "rate": 0.05 },
+          { "min": 500000, "max": 1000000, "rate": 0.20 },
+          { "min": 1000000, "max": null, "rate": 0.30 }
+        ],
+        "super_senior_80_plus": [
+          { "min": 0, "max": 500000, "rate": 0.0 },
+          { "min": 500000, "max": 1000000, "rate": 0.20 },
+          { "min": 1000000, "max": null, "rate": 0.30 }
+        ]
+      },
+      "rebate_87a": {
+        "resident_only": true,
+        "income_limit": 500000,
+        "max_rebate": 12500,
+        "marginal_relief": false,
+        "excludes_special_rate_cg": false
+      },
+      "surcharge_slabs": [
+        { "min": 5000000, "max": 10000000, "rate": 0.10 },
+        { "min": 10000000, "max": 20000000, "rate": 0.15 },
+        { "min": 20000000, "max": 50000000, "rate": 0.25 },
+        { "min": 50000000, "max": null, "rate": 0.37 }
+      ],
+      "cess_rate": 0.04,
+      "deduction_caps": {
+        "section_80c": 150000,
+        "section_80ccd_1b": 50000,
+        "section_80d_self_below_60": 25000,
+        "section_80d_self_senior": 50000,
+        "section_80d_parents_below_60": 25000,
+        "section_80d_parents_senior": 50000,
+        "section_80tta": 10000,
+        "section_80ttb": 50000,
+        "home_loan_interest_self_occupied_24b": 200000
+      }
+    }
+  }
+}

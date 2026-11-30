@@ -1,0 +1,7 @@
+{
+  "financial_year": "FY 2026-27",
+  "assessment_year": "AY 2027-28",
+  "configured": false,
+  "verified": false,
+  "notice": "Tax rules for FY 2026-27 (AY 2027-28) have not yet been verified and configured in this rule registry. Select a verified financial year (FY 2023-24, FY 2024-25, or FY 2025-26) or update tax_config/fy_2026_27.json once Finance Act rules are confirmed."
+}
